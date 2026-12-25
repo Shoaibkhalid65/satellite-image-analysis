@@ -1,0 +1,19 @@
+{
+  "dataset": "ericyu/LEVIRCD_Cropped256",
+  "split": "train",
+  "reason": "imageA identical to a test tile (possible leakage)",
+  "indices": [
+    3536,
+    3540,
+    3546,
+    3550,
+    6889
+  ],
+  "md5_imageA": [
+    "29ae0d06b7f68da9ca76afb8939b5390",
+    "317d2be5a080e0679f7c1629b2bc0065",
+    "e6b483e0e39fd08ea865f054625d947c",
+    "e5a7387082795889f20c167bd5956e01",
+    "c577662d73230e0bd66d291f4551af3d"
+  ]
+}
