@@ -1,0 +1,146 @@
+{
+  "val": {
+    "accuracy": 0.9896296296296296,
+    "macro_f1": 0.9892568153693386,
+    "kappa": 0.9884576628293994,
+    "loss": 0.04498812030966359,
+    "n_images": 4050,
+    "per_class": {
+      "AnnualCrop": {
+        "precision": 0.9822222222222222,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9822222222222222,
+        "support": 450.0
+      },
+      "Forest": {
+        "precision": 0.9977827050997783,
+        "recall": 1.0,
+        "f1-score": 0.9988901220865705,
+        "support": 450.0
+      },
+      "HerbaceousVegetation": {
+        "precision": 0.9778761061946902,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9800443458980045,
+        "support": 450.0
+      },
+      "Highway": {
+        "precision": 0.9919786096256684,
+        "recall": 0.9893333333333333,
+        "f1-score": 0.9906542056074766,
+        "support": 375.0
+      },
+      "Industrial": {
+        "precision": 0.9920634920634921,
+        "recall": 1.0,
+        "f1-score": 0.9960159362549801,
+        "support": 375.0
+      },
+      "Pasture": {
+        "precision": 0.9898305084745763,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9815126050420168,
+        "support": 300.0
+      },
+      "PermanentCrop": {
+        "precision": 0.9683377308707124,
+        "recall": 0.9786666666666667,
+        "f1-score": 0.9734748010610079,
+        "support": 375.0
+      },
+      "Residential": {
+        "precision": 1.0,
+        "recall": 0.9977777777777778,
+        "f1-score": 0.9988876529477196,
+        "support": 450.0
+      },
+      "River": {
+        "precision": 0.9946380697050938,
+        "recall": 0.9893333333333333,
+        "f1-score": 0.9919786096256684,
+        "support": 375.0
+      },
+      "SeaLake": {
+        "precision": 1.0,
+        "recall": 0.9977777777777778,
+        "f1-score": 0.9988876529477196,
+        "support": 450.0
+      }
+    }
+  },
+  "model": {
+    "name": "resnet50",
+    "parameters": 23528522,
+    "weights_mb": 94.326992,
+    "cpu_ms_per_image": 70.94259650000367
+  },
+  "test": {
+    "accuracy": 0.9898765432098765,
+    "macro_f1": 0.9896342890851468,
+    "kappa": 0.988733397791461,
+    "loss": 0.032259003542547605,
+    "n_images": 4050,
+    "per_class": {
+      "AnnualCrop": {
+        "precision": 0.9866071428571429,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9844097995545658,
+        "support": 450.0
+      },
+      "Forest": {
+        "precision": 1.0,
+        "recall": 0.9955555555555555,
+        "f1-score": 0.9977728285077951,
+        "support": 450.0
+      },
+      "HerbaceousVegetation": {
+        "precision": 0.9888143176733781,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9855072463768116,
+        "support": 450.0
+      },
+      "Highway": {
+        "precision": 0.9788359788359788,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9827357237715804,
+        "support": 375.0
+      },
+      "Industrial": {
+        "precision": 0.9893048128342246,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9879839786381842,
+        "support": 375.0
+      },
+      "Pasture": {
+        "precision": 0.9867549668874173,
+        "recall": 0.9933333333333333,
+        "f1-score": 0.9900332225913622,
+        "support": 300.0
+      },
+      "PermanentCrop": {
+        "precision": 0.9736842105263158,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9801324503311258,
+        "support": 375.0
+      },
+      "Residential": {
+        "precision": 0.9955555555555555,
+        "recall": 0.9955555555555555,
+        "f1-score": 0.9955555555555555,
+        "support": 450.0
+      },
+      "River": {
+        "precision": 0.9946524064171123,
+        "recall": 0.992,
+        "f1-score": 0.9933244325767691,
+        "support": 375.0
+      },
+      "SeaLake": {
+        "precision": 1.0,
+        "recall": 0.9977777777777778,
+        "f1-score": 0.9988876529477196,
+        "support": 450.0
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "data_root": "/kaggle/working/data",
+  "split_csv": "splits/eurosat_split.csv",
+  "runs": {
+    "L1": "resnet50",
+    "L2": "efficientnet_b3"
+  },
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 64,
+  "epochs": 20,
+  "freeze_epochs": 3,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "patience": 5,
+  "num_workers": 2,
+  "pretrained": true,
+  "smoke_images": 500,
+  "model": "resnet50",
+  "run_id": "L1",
+  "smoke": false,
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "device": "cuda",
+  "git_commit": "4576bad08d229705546fca5ea6c2d53c73ac2027"
+}
