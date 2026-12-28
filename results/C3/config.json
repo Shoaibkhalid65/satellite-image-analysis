@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "img_size": 256,
+  "batch_size": 16,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "max_epochs": 50,
+  "patience": 10,
+  "num_workers": 2,
+  "pretrained": true,
+  "focal_gamma": 2.0,
+  "focal_alpha": 0.75,
+  "model": "siamese_diff",
+  "loss": "bce_dice",
+  "run_id": "C3",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "segmentation_models_pytorch": "0.5.0",
+    "datasets": "4.8.5"
+  }
+}
