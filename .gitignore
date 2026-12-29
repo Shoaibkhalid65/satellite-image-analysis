@@ -223,6 +223,9 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/
+
+!weights/L2_best.pt
+!weights/C3_best.pt
 *.pt
 *.pth
 *.zip
