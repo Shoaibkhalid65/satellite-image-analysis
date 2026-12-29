@@ -224,10 +224,11 @@ __marimo__/
 
 data/
 
-!weights/L2_best.pt
-!weights/C3_best.pt
+
 *.pt
 *.pth
 *.zip
+!weights/L2_best.pt
+!weights/C3_best.pt
 __pycache__/
 .ipynb_checkpoints/
