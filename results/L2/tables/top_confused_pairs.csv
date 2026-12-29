@@ -1,0 +1,11 @@
+true_class,predicted_class,count
+AnnualCrop,PermanentCrop,4
+PermanentCrop,AnnualCrop,4
+AnnualCrop,Pasture,3
+HerbaceousVegetation,PermanentCrop,3
+Pasture,AnnualCrop,3
+PermanentCrop,HerbaceousVegetation,3
+River,Highway,3
+Forest,HerbaceousVegetation,2
+HerbaceousVegetation,Pasture,2
+Industrial,Highway,2

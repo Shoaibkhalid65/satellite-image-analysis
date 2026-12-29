@@ -1,0 +1,13 @@
+path,true_class,predicted_class,confidence
+eurosat/2750/HerbaceousVegetation/HerbaceousVegetation_2664.jpg,HerbaceousVegetation,Highway,0.9987794756889343
+eurosat/2750/HerbaceousVegetation/HerbaceousVegetation_2715.jpg,HerbaceousVegetation,HerbaceousVegetation,0.6548402309417725
+eurosat/2750/PermanentCrop/PermanentCrop_2393.jpg,PermanentCrop,HerbaceousVegetation,0.9970773458480835
+eurosat/2750/PermanentCrop/PermanentCrop_2228.jpg,PermanentCrop,PermanentCrop,0.9998832941055298
+eurosat/2750/AnnualCrop/AnnualCrop_732.jpg,AnnualCrop,Pasture,0.9700342416763306
+eurosat/2750/AnnualCrop/AnnualCrop_2979.jpg,AnnualCrop,AnnualCrop,0.9999988079071045
+eurosat/2750/Pasture/Pasture_127.jpg,Pasture,AnnualCrop,0.9773479700088501
+eurosat/2750/Pasture/Pasture_1233.jpg,Pasture,Pasture,0.9999934434890747
+eurosat/2750/Industrial/Industrial_176.jpg,Industrial,Highway,0.8996627330780029
+eurosat/2750/Industrial/Industrial_723.jpg,Industrial,Industrial,0.9999971389770508
+eurosat/2750/River/River_680.jpg,River,Highway,0.8784499168395996
+eurosat/2750/River/River_698.jpg,River,River,0.9999979734420776

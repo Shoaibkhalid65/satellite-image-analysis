@@ -2,5 +2,5 @@ run_id,date,model,split,image_size,batch_size,learning_rate,epochs,best_val_scor
 C1,2026-12-28,early_fusion,levir_official_train7115,256,16,0.0003,50,0.8799,0.8822,weights/C1_best.pt
 C2,2026-12-28,siamese_diff,levir_official_train7115,256,16,0.0003,26,0.8914,0.8899,weights/C2_best.pt
 C3,2026-12-28,siamese_diff,levir_official_train7115,256,16,0.0003,39,0.9047,0.8974,weights/C3_best.pt
-L1,28-12-26,resnet50,eurosat_split.csv,224,64,0.0001,20,0.9893,0.9896,weights/L1/best.pt
-L2,28-12-26,efficientnet_b3,eurosat_split.csv,224,64,0.0001,20,0.9877,0.9895,weights/L2/best.pt
+L1,2026-12-28,resnet50,eurosat_split.csv,224,64,0.0001,20,0.9893,0.9896,weights/L1/best.pt
+L2,2026-12-28,efficientnet_b3,eurosat_split.csv,224,64,0.0001,20,0.9877,0.9895,weights/L2/best.pt
