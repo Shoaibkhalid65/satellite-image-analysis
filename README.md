@@ -84,6 +84,12 @@ The two models perform almost identically (L1 was slightly ahead on validation).
 
 The EfficientNet-B3 model makes 41 errors on the test set (95% Wilson interval for accuracy: 98.63% to 99.25%). The most frequent confusions are between AnnualCrop and PermanentCrop (4 in each direction).
 
+### Training curves
+
+The backbone was frozen for the first 3 epochs. Loss drops sharply once all layers are fine-tuned at epoch 4, and validation macro-F1 levels off after about epoch 7.
+
+![Training and validation curves of EfficientNet-B3](results/L2/curves.png)
+
 ### Confusion matrix
 
 ![Normalised confusion matrix of EfficientNet-B3 on the EuroSAT test set](results/L2/figures/confusion_matrix_normalized.png)
@@ -112,6 +118,12 @@ Three runs compare how the two images are combined and which loss is used. All u
 | **C3** | **Siamese difference** | **BCE + Dice** | **0.39** | **0.905** | **0.890** | **0.897** | **0.814** |
 
 C3 was selected as the final model because it had the highest validation F1 (0.905). Metrics are computed from pixel counts summed over the whole test set. Each run has about 14.3 M parameters. These are single-seed runs, so read the small gaps between them with care.
+
+### Training curves
+
+C1 reached its best validation F1 at epoch 47, close to the 50-epoch limit, while C2 and C3 peaked earlier and stopped early. C3 shows a clear gap between training and validation loss, but its validation F1 stays stable. Loss values of focal and BCE + Dice are on different scales, so compare the runs by F1. The F1 shown here uses a fixed threshold of 0.5.
+
+![Loss and validation F1 curves of C1, C2 and C3](results/C3/figures/training_curves.png)
 
 ### Comparing the three runs
 
