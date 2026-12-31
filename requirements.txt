@@ -1,0 +1,26 @@
+# Full environment: training, evaluation, analysis, app and tests.
+# For the web app only (smaller, CPU-only PyTorch), use app/requirements.txt.
+# Training used torch 2.11.0 on CUDA 13.0 (Kaggle T4 GPU).
+
+# Deep learning
+torch==2.11.0
+torchvision==0.26.0
+segmentation-models-pytorch==0.5.0
+timm==1.0.32
+
+# Data
+datasets==4.8.5
+numpy
+pandas
+pillow
+pyyaml
+
+# Evaluation and figures
+scikit-learn
+matplotlib
+
+# Web app
+streamlit==1.69.0
+
+# Tests
+pytest
